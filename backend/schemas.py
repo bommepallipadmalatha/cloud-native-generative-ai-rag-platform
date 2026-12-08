@@ -1,3 +1,4 @@
+
 from pydantic import BaseModel
 from typing import Optional
 
@@ -7,6 +8,7 @@ class HealthResponse(BaseModel):
 
 
 class DocumentUploadResponse(BaseModel):
+    document_id: str
     filename: str
     message: str
     status: str
